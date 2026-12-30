@@ -68,7 +68,7 @@ export class Line extends React.Component<any, any> {
                                     if (valueType === '[object Object]') {
                                         value = Object.assign({}, value);
                                     }
-                                } catch (e) { // only happens when typeof is protected (...randomly)
+                                } catch { // only happens when typeof is protected (...randomly)
                                 }
                             }
                             const Type = which(value);

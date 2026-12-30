@@ -1,7 +1,7 @@
 /*global document window */
 import { parse } from '@babel/parser';
 
-import * as copy from 'copy-to-clipboard';
+import copy from 'copy-to-clipboard';
 
 let container: any = null;
 

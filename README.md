@@ -68,43 +68,40 @@ env.API_BASE // Node url
 env.editors // Open editor tabs info
 ```
 ## Usage
-### Dev server:
-```npm
-npm start
+
+Install the component and its peer dependencies in your React app.
+
+```sh
+npm install @waves/waves-repl @waves/ride-js@^3.1.0 react@^19.2.5 react-dom@^19.2.5
 ```
-Starts dev server
-### React component
-```typescript jsx
+
+Use a bundler that handles CSS imports and SVG URLs. TypeScript projects that check dependency declarations need Node types for the Waves crypto library's `Buffer` type.
+
+```tsx
 import * as React from 'react';
-import {render} from 'react-dom';
-import {Repl} from 'waves-repl';
+import { createRoot } from 'react-dom/client';
+import { Repl } from '@waves/waves-repl';
 
-class App extends React.Component {
-    public consoleRef = React.createRef<Repl>();
-
-    componentDidMount(){
-        // Get console instance
-        const console = this.consoleRef.current!;
-        
-        // Access to console api
-        (global as any)['updateEnv'] = console.updateEnv;
-        (global as any)['API'] = console.API;
-        (global as any)['methods'] = console.methods;
-
-        (global as any)['updateEnv']({
-            SEED: 'abracadabra',
+function App() {
+    const repl = React.useRef<Repl>(null);
+    React.useEffect(() => {
+        repl.current?.updateEnv({
             API_BASE: 'https://nodes-testnet.wavesnodes.com',
             CHAIN_ID: 'T',
-            file: () => 'Placeholder file content'
+            file: () => 'true'
         });
+    }, []);
 
-    }
-    render(){
-        return <Repl theme="dark" ref={this.consoleRef}/>
-    }
+    return <Repl theme="dark" ref={repl} />;
 }
-render(<App/>, document.getElementById('root'));
+
+createRoot(document.getElementById('root')!).render(<App />);
 ```
 
+## Development and releases
 
+Run `npm ci` and `npm start` to open the demo at http://localhost:3001.
+Run `npm test` to build the library and check the package contents, compiler and JavaScript evaluator.
+Use `npm pack` to build a local tarball.
 
+The shared Waves publishing workflow runs tests before publishing. Pushes to `master` publish under the `snapshot` tag. Publishing a GitHub release sets the package version from the release tag and publishes under `latest`.

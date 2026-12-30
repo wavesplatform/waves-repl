@@ -1,6 +1,6 @@
 import reducers from './reducers';
 import middlewares from "./middlewares";
-import { createStore, compose, applyMiddleware } from 'redux';
+import { createStore } from 'redux';
 
 // if ((<any>window).__REDUX_DEVTOOLS_EXTENSION__) {
 //     middlewares.push((<any>window).__REDUX_DEVTOOLS_EXTENSION__());

@@ -1,11 +1,4 @@
 const path = require('path');
-const HtmlWebpackPlugin = require('html-webpack-plugin');
-const NodePolyfillPlugin = require('node-polyfill-webpack-plugin');
-
-const htmlWebpackPlugin = new HtmlWebpackPlugin({
-    template: path.join(__dirname, 'examples/src/index.html'),
-    filename: './index.html',
-});
 
 module.exports = {
     entry: path.join(__dirname, 'examples/src/index.tsx'),
@@ -17,23 +10,23 @@ module.exports = {
                 exclude: /node_modules/,
             },
             {
+                test: /\.svg$/,
+                type: 'asset/inline',
+            },
+            {
                 test: /\.css$/,
                 use: [
                     'style-loader',
                     'css-loader',
-                    'postcss-loader',
                 ],
             },
         ],
     },
-    plugins: [
-        htmlWebpackPlugin,
-        new NodePolyfillPlugin(),
-    ],
     resolve: {
         extensions: ['.js', '.jsx', '.ts', '.tsx'],
     },
     devServer: {
+        static: path.join(__dirname, 'examples/src'),
         port: 3001,
     },
 };

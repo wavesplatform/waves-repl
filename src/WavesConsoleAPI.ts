@@ -1,5 +1,5 @@
 import * as wt from '@waves/waves-transactions';
-import { libs, TTx, TTxParams, TSeedTypes } from '@waves/waves-transactions/';
+import { libs, TTx, TTxParams, TSeedTypes } from '@waves/waves-transactions';
 import { create as createNodeApi } from '@waves/node-api-js';
 import { compile as cmpl } from '@waves/ride-js';
 
@@ -140,7 +140,6 @@ export class WavesConsoleAPI {
             pos: number = -1,
             al0: string = '',
             type: string = typeof func,
-            params: Array<any> = [],
             aliases: Array<string> = [];
 
         // Try to find function name

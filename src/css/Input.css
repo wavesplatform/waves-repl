@@ -18,7 +18,7 @@
 .Input:before {
   position: absolute;
   content: '';
-  background-image: svg-load('src/repl/svg/prompt.svg');
+  background-image: url('../svg/prompt.svg');
   background-size: contain;
   top: 0.9rem;
   left: 0.4rem;
@@ -29,7 +29,7 @@
 }
 
 .Line .input:before {
-  background-image: svg-load('../svg/in.svg');
+  background-image: url('../svg/in.svg');
 }
 
 .Input .cli,

@@ -7,12 +7,12 @@ on:
 
 jobs:
   publish:
-    uses: wavesplatform/publish-to-npm/.github/workflows/publish.yml@7d9462af686d83552d72097bf47a892e43d11f6e
+    uses: wavesplatform/publish-to-npm/.github/workflows/publish.yml@975cfdb3c39dfbb6b4bbb59998c4f4a434e18d30
     with:
       environment: NPMJS
       event_name: ${{ github.event_name }}
-      test: false
       version: ${{ github.event.release.tag_name }}
+      test: true
     permissions:
       id-token: write
       contents: read

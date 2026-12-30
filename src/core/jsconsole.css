@@ -139,7 +139,7 @@ body, html, #root {
 .Input:before {
   position: absolute;
   content: '';
-  background-image: svg-load('../svg/prompt.svg');
+  background-image: url('../svg/prompt.svg');
   background-size: contain;
   top: 0.9rem;
   left: 0.4rem;
@@ -150,7 +150,7 @@ body, html, #root {
 }
 
 .Line .input:before {
-  background-image: svg-load('../svg/in.svg');
+  background-image: url('../svg/in.svg');
 }
 
 .Input .cli,
@@ -285,7 +285,7 @@ body, html, #root {
 }
 
 .Line .input:before {
-  background-image: svg-load('../svg/in.svg');
+  background-image: url('../svg/in.svg');
   top: 0.9rem;
 }
 
@@ -294,7 +294,7 @@ body, html, #root {
 }
 
 .Line .output:before {
-  background-image:  svg-load('../svg/out.svg');
+  background-image:  url('../svg/out.svg');
 }
 
 .Line .output.log:before {
@@ -302,7 +302,7 @@ body, html, #root {
 }
 
 .Line .error.output:before {
-  background-image:  svg-load('../svg/error.svg');
+  background-image:  url('../svg/error.svg');
 }
 
 .Line:hover .LineNav,
@@ -441,19 +441,19 @@ body, html, #root {
 }
 
 .icon.copy {
-  background-image:  svg-load('../svg/copy.svg');
+  background-image:  url('../svg/copy.svg');
 }
 
 .icon.link {
-  background-image:  svg-load('../svg/link.svg');
+  background-image:  url('../svg/link.svg');
 }
 
 .icon.search {
-  background-image:  svg-load('../svg/search.svg');
+  background-image:  url('../svg/search.svg');
 }
 
 .icon.expand {
-  background-image:  svg-load('../svg/expand.svg');
+  background-image:  url('../svg/expand.svg');
   padding: 0;
   background-color: transparent;
   margin: 0;

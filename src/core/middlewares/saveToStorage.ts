@@ -14,7 +14,7 @@ const save = (key: string, value:any, store = 'session') => {
             `jsconsole.${key}`,
             JSON.stringify(value)
         );
-    } catch (e) {
+    } catch {
     }
 };
 
