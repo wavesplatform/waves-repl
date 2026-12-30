@@ -1,22 +1,21 @@
 {
   "compilerOptions": {
     "strict": true,
-    "target": "es6",
+    "target": "ES2022",
     "jsx": "react",
 
-    "module": "commonjs",
+    "module": "Node20",
     "rootDir": ".",
     "lib": [
-      "es7",
+      "ES2022",
       "dom"
     ],
+    "types": ["node"],
     "typeRoots": [
       "node_modules/@types",
       "typings"
     ],
-    "declaration": true,
     "outDir": "dist",
-    "allowSyntheticDefaultImports": true,
     "skipLibCheck": true
   },
   "include": [

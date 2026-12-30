@@ -53,19 +53,19 @@
 }
 
 .icon.copy {
-  background-image: svg-load('../svg/copy.svg');
+  background-image: url('../svg/copy.svg');
 }
 
 .icon.link {
-  background-image: svg-load('../svg/link.svg');
+  background-image: url('../svg/link.svg');
 }
 
 .icon.search {
-  background-image: svg-load('../svg/search.svg');
+  background-image: url('../svg/search.svg');
 }
 
 .icon.expand {
-  background-image: svg-load('../svg/expand.svg');
+  background-image: url('../svg/expand.svg');
   padding: 0;
   background-color: transparent;
   margin: 0;

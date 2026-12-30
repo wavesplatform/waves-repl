@@ -1,6 +1,6 @@
 import { getContainer } from './run';
 import { WavesConsoleAPI } from '../../WavesConsoleAPI';
-import { libs, TTx } from '@waves/waves-transactions/';
+import { libs, TTx } from '@waves/waves-transactions';
 import axios from 'axios';
 
 import { Console } from '..';
@@ -94,7 +94,7 @@ const getApiMethodWrappers = (consoleApi: WavesConsoleAPI, console: Console): IA
 
                         pushExplorerLinkToConsole(href);
                     }
-                } catch (e) {
+                } catch {
                     console.log('Error occured during network byte check');
                 }
             }

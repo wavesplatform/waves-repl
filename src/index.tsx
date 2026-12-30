@@ -5,10 +5,12 @@ import { setEnv } from './core/actions/Env';
 import { setTheme } from './core/actions/Settings';
 import { App } from './core/containers/App';
 import { Console } from './core/components/Console';
-import './css/index.css';
-import './core/jsconsole.css';
 import { WavesConsoleAPI } from './WavesConsoleAPI';
 import WavesConsoleMethods from './WavesConsoleMethods';
+
+// Load styles without exposing CSS imports in the public TypeScript declarations.
+require('./css/index.css');
+require('./core/jsconsole.css');
 
 interface IReplProps {
     theme: string,
@@ -61,7 +63,7 @@ export class Repl extends React.Component<IReplProps> {
     }
 
     render() {
-        const {theme, readOnly, ...rest} = this.props;
+        const {readOnly} = this.props;
         return (
             <Provider store={this.store}>
                 <App

@@ -27,7 +27,7 @@ function whichType(value: any): GenericType {
     let type = '[object Object]';
     try {
         type = ({}).toString.call(value);
-    } catch (e) { // only happens when typeof is protected (...randomly)
+    } catch { // only happens when typeof is protected (...randomly)
     }
 
     if (type === '[object String]') {

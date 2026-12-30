@@ -37,7 +37,7 @@
 }
 
 .Line .input:before {
-  background-image: svg-load('../svg/in.svg');
+  background-image: url('../svg/in.svg');
   top: 0.9rem;
 }
 
@@ -46,7 +46,7 @@
 }
 
 .Line .output:before {
-  background-image: svg-load('../svg/out.svg');
+  background-image: url('../svg/out.svg');
 }
 
 .Line .output.log:before {
@@ -54,7 +54,7 @@
 }
 
 .Line .error.output:before {
-  background-image: svg-load('../svg/error.svg');
+  background-image: url('../svg/error.svg');
 }
 
 .Line:hover .LineNav,
